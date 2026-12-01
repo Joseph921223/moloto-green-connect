@@ -1,0 +1,277 @@
+
+.admin-page {
+  min-height: 100vh;
+  background: #f0faf2;
+  color: #183b2a;
+}
+
+.admin-header {
+  background: #163c27;
+  color: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-header h2 {
+  margin: 0 0 5px;
+}
+
+.admin-header span {
+  font-size: 13px;
+  color: #d4ead9;
+}
+
+.admin-logout,
+.admin-refresh {
+  border: none;
+  background: #16813b;
+  color: white;
+  padding: 11px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.admin-welcome {
+  margin-bottom: 35px;
+}
+
+.admin-label,
+.admin-reference-label {
+  color: #16813b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.admin-welcome h1 {
+  margin: 8px 0;
+  font-size: 32px;
+}
+
+.admin-welcome p,
+.admin-section-heading p {
+  color: #718078;
+}
+
+.admin-requests-section {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.admin-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.admin-section-heading h2 {
+  margin: 0;
+}
+
+.admin-filter {
+  margin: 25px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-filter select {
+  padding: 10px;
+  border: 1px solid #cbd9ce;
+  border-radius: 7px;
+  background: white;
+}
+
+.admin-request-list {
+  display: grid;
+  gap: 20px;
+}
+
+.admin-request-card {
+  border: 1px solid #e1ebe4;
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.admin-request-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e7eee9;
+}
+
+.admin-request-top h3 {
+  margin: 7px 0 0;
+}
+
+.admin-status {
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status-approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-in_progress {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.status-completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status-rejected {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.admin-customer-details,
+.admin-request-details {
+  padding: 15px 0;
+  border-bottom: 1px solid #e7eee9;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.admin-customer-details h4 {
+  margin-top: 0;
+}
+
+.admin-customer-details p,
+.admin-request-details p {
+  margin: 7px 0;
+}
+
+.admin-actions {
+  padding-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.admin-actions button {
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.approve-button,
+.complete-button {
+  background: #16813b;
+}
+
+.progress-button {
+  background: #147d91;
+}
+
+.reject-button {
+  background: #bd3434;
+}
+
+.reject-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+}
+
+.reject-controls textarea {
+  flex: 1 1 250px;
+  min-height: 65px;
+  padding: 10px;
+  border: 1px solid #cbd9ce;
+  border-radius: 7px;
+  font: inherit;
+}
+
+.admin-success,
+.admin-error {
+  padding: 12px;
+  border-radius: 7px;
+  margin: 15px 0;
+}
+
+.admin-success {
+  background: #e1f5e5;
+  color: #155724;
+}
+
+.admin-error {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.admin-empty {
+  padding: 30px;
+  text-align: center;
+  color: #718078;
+}
+
+.admin-final-status {
+  color: #718078;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .admin-content {
+    padding: 25px 12px;
+  }
+
+  .admin-requests-section {
+    padding: 16px;
+  }
+
+  .admin-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-request-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-filter {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-welcome h1 {
+    font-size: 26px;
+  }
+}

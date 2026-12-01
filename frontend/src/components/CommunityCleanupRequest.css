@@ -1,0 +1,136 @@
+
+.cleanup-request-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f0f7f1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.cleanup-request-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.cleanup-request-card h1 {
+  color: #176b3a;
+  margin: 25px 0 10px;
+  font-size: 28px;
+}
+
+.cleanup-request-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.cleanup-request-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cleanup-request-card label {
+  font-weight: 600;
+  color: #333;
+  margin-top: 8px;
+}
+
+.cleanup-request-card input,
+.cleanup-request-card select,
+.cleanup-request-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5ded7;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #333333;
+}
+
+.cleanup-request-card select option {
+  background-color: #ffffff;
+  color: #333333;
+}
+
+
+.cleanup-request-card textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.cleanup-request-card input:focus,
+.cleanup-request-card select:focus,
+.cleanup-request-card textarea:focus {
+  outline: none;
+  border-color: #238447;
+  box-shadow: 0 0 0 3px rgba(35, 132, 71, 0.12);
+}
+
+.cleanup-request-card form button {
+  margin-top: 15px;
+  padding: 14px;
+  background: #238447;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cleanup-request-card form button:hover {
+  background: #176b3a;
+}
+
+.cleanup-request-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cleanup-back-button {
+  padding: 10px 15px;
+  background: #e8f3eb;
+  color: #176b3a;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cleanup-success {
+  padding: 13px;
+  margin-bottom: 18px;
+  background: #e4f5e9;
+  color: #176b3a;
+  border-radius: 8px;
+}
+
+.cleanup-error {
+  padding: 13px;
+  margin-bottom: 18px;
+  background: #fde8e8;
+  color: #b42318;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .cleanup-request-page {
+    padding: 20px 12px;
+  }
+
+  .cleanup-request-card {
+    padding: 22px;
+  }
+
+  .cleanup-request-card h1 {
+    font-size: 23px;
+  }
+}

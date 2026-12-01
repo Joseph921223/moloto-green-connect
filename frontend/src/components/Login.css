@@ -1,0 +1,135 @@
+
+.login-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #f0faf2, #ffffff);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
+}
+
+.login-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-heading span {
+  color: #16813b;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.login-heading h1 {
+  color: #163c27;
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.login-heading p {
+  color: #718078;
+  line-height: 1.6;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-card label {
+  color: #355442;
+  font-weight: 600;
+  margin: 16px 0 8px;
+  font-size: 14px;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce7df;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  color: #183b2a;
+  background: #ffffff;
+  opacity: 1;
+}
+
+.login-card input::placeholder {
+  color: #718078;
+  opacity: 1;
+}
+
+.login-card input:focus {
+  border-color: #16813b;
+  box-shadow: 0 0 0 3px rgba(22, 129, 59, 0.1);
+}
+
+.login-card form button {
+  margin-top: 28px;
+  background: #16813b;
+  color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-card form button:hover {
+  background: #11652e;
+}
+
+.login-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-success {
+  background: #e3f5e8;
+  color: #11652e;
+  padding: 13px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+.login-error {
+  background: #fff0f0;
+  color: #b42318;
+  padding: 13px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 600px) {
+  .login-card {
+    padding: 25px 20px;
+  }
+
+  .login-heading h1 {
+    font-size: 27px;
+  }
+}
+.back-home-button {
+  background: transparent;
+  color: #16813b;
+  border: 1px solid #16813b;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.back-home-button:hover {
+  background: #16813b;
+  color: white;
+}

@@ -1,0 +1,129 @@
+
+.waste-request-page {
+  min-height: 100vh;
+  background: #f0faf2;
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.waste-request-card {
+  width: 100%;
+  max-width: 650px;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
+}
+
+.request-back-button {
+  background: transparent;
+  color: #16813b;
+  border: 1px solid #16813b;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.request-back-button:hover {
+  background: #16813b;
+  color: white;
+}
+
+.waste-request-card h1 {
+  color: #163c27;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.waste-request-card > p {
+  color: #718078;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.waste-request-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.waste-request-card label {
+  color: #355442;
+  font-weight: 600;
+  font-size: 14px;
+  margin: 16px 0 8px;
+}
+
+.waste-request-card input,
+.waste-request-card select,
+.waste-request-card textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce7df;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #183b2a;
+  background: white;
+  outline: none;
+}
+
+.waste-request-card textarea {
+  min-height: 100px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.waste-request-card input:focus,
+.waste-request-card select:focus,
+.waste-request-card textarea:focus {
+  border-color: #16813b;
+  box-shadow: 0 0 0 3px rgba(22, 129, 59, 0.08);
+}
+
+.waste-request-card form button[type="submit"] {
+  margin-top: 28px;
+  background: #16813b;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.waste-request-card form button[type="submit"]:hover {
+  background: #11652e;
+}
+
+.waste-request-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.request-success {
+  background: #e3f5e8;
+  color: #11652e;
+  padding: 13px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.request-error {
+  background: #fff0f0;
+  color: #b42318;
+  padding: 13px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 600px) {
+  .waste-request-card {
+    padding: 25px 20px;
+  }
+
+  .waste-request-card h1 {
+    font-size: 24px;
+  }
+}

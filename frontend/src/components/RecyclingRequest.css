@@ -1,0 +1,145 @@
+
+.recycling-page {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f0faf2;
+  color: #183b2a;
+}
+
+.recycling-card {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(22, 60, 39, 0.08);
+}
+
+.recycling-card h1 {
+  margin: 25px 0 10px;
+  color: #163c27;
+}
+
+.recycling-card p {
+  color: #718078;
+  line-height: 1.6;
+}
+
+.recycling-card h3 {
+  margin: 25px 0 15px;
+}
+
+.recycling-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.recycling-card form > label {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.recycling-card input:not([type="checkbox"]),
+.recycling-card select,
+.recycling-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5e3d9;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.recycling-card textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.material-item {
+  padding: 16px;
+  margin-bottom: 10px;
+  border: 1px solid #d5e3d9;
+  border-radius: 9px;
+  background: #f8fcf9;
+}
+
+.material-item > label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.material-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #16813b;
+}
+
+.material-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.material-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-weight: 500;
+}
+
+.recycling-card button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 7px;
+  background: #16813b;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.recycling-card button:hover {
+  background: #12662f;
+}
+
+.recycling-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recycling-card .recycling-success {
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 7px;
+  background: #e4f6e9;
+  color: #176b32;
+}
+
+.recycling-card .recycling-error {
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 7px;
+  background: #fdeaea;
+  color: #a32323;
+}
+
+@media (max-width: 600px) {
+  .recycling-page {
+    padding: 20px 12px;
+  }
+
+  .recycling-card {
+    padding: 22px 16px;
+  }
+
+  .material-fields {
+    grid-template-columns: 1fr;
+  }
+}
