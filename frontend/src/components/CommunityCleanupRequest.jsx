@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import './CommunityCleanupRequest.css'
+import API_BASE_URL from '../api'
 
 function CommunityCleanupRequest({ user, onBack }) {
   const [formData, setFormData] = useState({
@@ -36,7 +37,7 @@ function CommunityCleanupRequest({ user, onBack }) {
       const token = sessionStorage.getItem('mgc_access_token')
 
       const response = await fetch(
-        'http://127.0.0.1:5000/api/v1/service-requests',
+        `${API_BASE_URL}/api/v1/service-requests`,
         {
           method: 'POST',
           headers: {

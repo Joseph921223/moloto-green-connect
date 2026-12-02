@@ -1,6 +1,7 @@
 
 import { useEffect, useState } from 'react'
 import './AdminDashboard.css'
+import API_BASE_URL from '../api'
 
 function AdminDashboard({ user, onLogout }) {
   const [requests, setRequests] = useState([])
@@ -28,7 +29,7 @@ function AdminDashboard({ user, onLogout }) {
         : `?status=${encodeURIComponent(filter)}`
 
       const response = await fetch(
-        `http://127.0.0.1:5000/api/v1/admin/service-requests${query}`,
+        `${API_BASE_URL}/api/v1/admin/service-requests${query}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -76,7 +77,7 @@ function AdminDashboard({ user, onLogout }) {
       const token = sessionStorage.getItem('mgc_access_token')
 
       const response = await fetch(
-        `http://127.0.0.1:5000/api/v1/admin/service-requests/${encodeURIComponent(reference)}/status`,
+        `${API_BASE_URL}/api/v1/admin/service-requests/${encodeURIComponent(reference)}/status`,
         {
           method: 'PATCH',
           headers: {

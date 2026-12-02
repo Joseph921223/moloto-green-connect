@@ -1,6 +1,7 @@
 
 import { useState } from 'react'
 import './Login.css'
+import API_BASE_URL from '../api'
 
 function Login({ onBack, onLoginSuccess }) {
   const [identifier, setIdentifier] = useState('')
@@ -17,7 +18,7 @@ function Login({ onBack, onLoginSuccess }) {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/api/v1/auth/login',
+        `${API_BASE_URL}/api/v1/auth/login`,
         {
           method: 'POST',
           headers: {
