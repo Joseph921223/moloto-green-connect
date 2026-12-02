@@ -20,12 +20,15 @@ def create_app():
     migrate.init_app(app, db)
     jwt.init_app(app)
 
-    # Allow our React frontend to communicate with the API
+    # Allow local and deployed React frontends
     cors.init_app(
         app,
         resources={
             r"/api/*": {
-                "origins": ["http://localhost:5173"]
+                "origins": [
+                    "http://localhost:5173",
+                    "https://stupendous-chebakia-adfe68.netlify.app"
+                ]
             }
         }
     )
