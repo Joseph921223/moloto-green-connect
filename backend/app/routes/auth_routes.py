@@ -1,4 +1,4 @@
-from flask import Blueprint, request, jsonify
+from flask import Blueprint, request, jsonify, current_app
 
 from app.services.auth_service import register_customer, login_customer
 from flask_jwt_extended import create_access_token, jwt_required, get_jwt_identity
@@ -48,6 +48,16 @@ def register():
             "success": False,
             "message": str(error)
         }), 400
+        
+    except Exception:
+        db.session.rollback()
+        current_app.logger.exception(
+            "Unexpected error during customer registration"
+        )
+        return jsonify({
+            "success": False,
+            "message": "Registration failed because of a server error. Please try again later."
+        }), 500
 
 
 @auth_bp.route("/login", methods=["POST"])
